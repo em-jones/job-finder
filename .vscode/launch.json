@@ -1,0 +1,9 @@
+{
+  "configurations": [
+    {
+      "type": "go",
+      "request": "attach",
+      "mode": "remote"
+    }
+  ]
+}
